@@ -10,7 +10,7 @@ export default function SearchBar({ onSubmit }: SearchBarProps) {
   function handleSubmit(formData: FormData) {
     const query = formData.get("query") as string;
     if (query === "") {
-      toast("Please enter your search query.");
+      toast.error("Please enter your search query.");
 
       return;
     } 

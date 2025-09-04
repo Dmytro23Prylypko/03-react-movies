@@ -27,7 +27,7 @@ function App() {
           setIsError(false);
           const moviesArray = await fetchMovies(movieName);
           if (moviesArray.length === 0) {
-            toast("No movies found for your request.");
+            toast.error("No movies found for your request.");
           } else {
             setMovies(moviesArray);
           }
